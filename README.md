@@ -9,8 +9,9 @@ Media files for Omega Console (a SillyTavern extension). Media only — no code.
 | `booth/lucid_trigger-07e416c2.mp3` | Mythic Atelier booth song — "Lucid Trigger" by Liq_mmry · CC0 1.0 (Public Domain Dedication) · https://opengameart.org/content/lucid-trigger |
 | `rivalry/m*-<hash>.bin` (11 files) | Rivalry music — **sealed packs**: encrypted, they open only inside Omega Console. Licensed music (The Sakura Effect · Dalton Attig), licence held by xo.nara — not for download, playback outside the Console, reuse or redistribution. |
 | `booth/xmas-m-de74f463.bin` | Evergreen booth song — **sealed pack**: encrypted, it opens only inside Omega Console. "Jolly Beats" by VOiD1 Gaming (Christmas Music Pack), used under its Game Asset License held by xo.nara — not for download, not for reuse, all rights reserved |
+| `booth/hanabi-m-b1489150.bin` | Hanabi booth song — **sealed pack**: encrypted, it opens only inside Omega Console. "Year End Market" by wafusoundworks (WAFU Vol.51 — Japanese New Year Music Pack · https://wafusoundworks.itch.io/wafu-vol51-japanese-new-year-music-pack), free and royalty-free under its creator's licence |
 
 The Console fetches these files by their raw link, so never move, rename or delete a file while the Console points at it.
 A new clip goes in as a new file. Booth songs carry the first 8 hex of their SHA-256 in the name; the Console checks size + SHA-256 before it plays them, so a changed song is always a new file.
 
-© xo.nara — all rights reserved, except the CC0 songs above, which stay CC0 (credit to their creators). The sealed Rivalry music and the sealed Evergreen song stay under their own licences: all rights reserved.
+© xo.nara — all rights reserved, except the CC0 songs above, which stay CC0 (credit to their creators). The sealed Rivalry music and the sealed Evergreen and Hanabi songs stay under their own licences: all rights reserved.
